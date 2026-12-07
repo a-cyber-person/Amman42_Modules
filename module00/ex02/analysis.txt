@@ -1,0 +1,37 @@
+1. NOTICE PERIOD IN THE LEASE
+
+The lease requires a three-month notice period under Article 6.1.
+
+
+2. REDUCED NOTICE PERIOD
+
+- Possible: Yes.
+- Reason(s):
+  1. The property is located in Light City (Ursa Minor Beta), which is classified as a high-demand rental area.
+  2. The tenant is relocating due to their employer's headquarters move to Magrathea.
+- Article(s) of the Housing Code:
+  Article L-213, paragraphs 1° and 2°.
+  Article L-210 establishes that the Housing Code is mandatory and takes precedence over contractual provisions that disadvantage the tenant.
+
+
+3. EARLIEST DEPARTURE
+
+- Letter sent: 7 December 2026 (today).
+- Estimated receipt by the landlord: 9 December 2026 (assuming 2 days for recorded delivery).
+- Earliest possible departure: 9 January 2027 (one month after receipt).
+- Compatible with the move in 5 weeks: Yes.
+- Explanation:
+  The reduced one-month notice period applies because the property is in a high-demand rental area and the tenant is being relocated by their employer. The notice period starts when the landlord receives the letter, not when it is sent, according to Article L-214. The move is expected on 11 January 2027, so the notice period will have expired before then.
+
+
+4. FORBIDDEN CLAUSES
+
+| Lease clause (article) | What it says | Housing Code article that forbids it |
+|------------------------|--------------|--------------------------------------|
+| Article 4.1 | Requires rent to be paid exclusively by direct debit. | Article L-220(a) |
+| Article 4.2 | Imposes a 10% weekly penalty for late rent payments. | Article L-220(b) |
+| Article 7.3 | Requires the tenant to use an insurance company chosen by the landlord. | Article L-220(d) |
+| Article 7.5 | Completely prohibits keeping pets. | Article L-220(c) |
+
+ADDITIONAL NOTE:
+Article 6.1 provides for three months' notice, but it cannot override the statutory one-month notice entitlement under Article L-213. Article L-210 makes these legal protections mandatory.

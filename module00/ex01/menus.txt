@@ -1,0 +1,82 @@
+FOOD SPOTTED IN THE FRIDGE
+
+DAIRY & EGGS
+- Skyr yogurt
+- Regular yogurt
+- Actimel
+- St Môret cream cheese
+- Sliced cheese
+- Milk
+- Almond milk
+- Eggs
+
+FRUITS
+- Strawberries
+- Grapes
+- Pineapple
+- Apples
+- Oranges
+
+VEGETABLES
+- Lettuce
+- Shredded carrots
+- Whole carrots
+- Cherry tomatoes
+- Red bell pepper
+- Green bell pepper
+
+MEAT & READY-MADE FOOD
+- Packaged sliced meat
+- Prepared salad
+- Packaged food containers (contents unclear)
+
+SAUCES & DRINKS
+- Ketchup
+- Mayonnaise
+- Mustard
+- Pickles
+- Orange juice
+- Coca-Cola
+- Sparkling water
+- Bottled water
+
+
+DINNERS FOR THE NEXT 5 DAYS
+
+| Day | Dish | People | Fridge items used | Preparation time |
+|-------|------|--------|-------------------|------------------|
+| Day 1 | Vegetable and cheese omelette with salad | 4 | Eggs, peppers, tomatoes, lettuce, cheese | 20 min |
+| Day 2 | Chicken and vegetable rice skillet | 4 | Carrots, peppers, tomatoes | 30 min |
+| Day 3 | Creamy tomato and cheese pasta with salad | 5 | Cream cheese, tomatoes, lettuce, carrots, cheese | 25 min |
+| Day 4 | Meat and cheese wraps | 4 | Sliced meat, cheese, lettuce, carrots, tomatoes, yogurt | 15 min |
+| Day 5 | Creamy carrot soup with grilled cheese sandwiches | 4 | Carrots, tomatoes, milk, cream cheese, cheese | 30 min |
+
+
+SHOPPING LIST
+
+Aisle: Meat
+| Item | Estimated price (JOD) |
+|------|-----------------------|
+| Chicken breast (1 kg) | 5.50 |
+
+Aisle: Grains & Bakery
+| Item | Estimated price (JOD) |
+|------|-----------------------|
+| Rice (1 kg) | 1.50 |
+| Pasta (1 kg) | 1.50 |
+| Bread (2 loaves) | 1.50 |
+| Tortilla wraps (1 pack) | 1.50 |
+
+Aisle: Canned Goods
+| Item | Estimated price (JOD) |
+|------|-----------------------|
+| Chopped tomatoes (2 cans) | 1.40 |
+
+Aisle: Vegetables
+| Item | Estimated price (JOD) |
+|------|-----------------------|
+| Potatoes (1.5 kg) | 1.25 |
+| Onions (1 kg) | 0.80 |
+| Cucumbers (1 kg) | 0.80 |
+
+Total: 15.75 JOD

@@ -1,0 +1,124 @@
+
+MESSAGE 1
+
+- Tool used: Chatgpt/Deepseek
+
+- Original prompt: 
+write me an email for my boss
+
+- Result:
+Sure — I can write it, but I need a few details first:
+What's the email about? (e.g., time off request, project update, calling in sick, asking for a raise, following up on something)
+Your boss's name and your name
+Tone — formal, friendly, brief?
+Any specific details to include (dates, numbers, deadlines, etc.)
+If you just want a general template, here's a flexible one:
+Subject: [Clear, specific topic]
+Hi [Boss's name],
+I'm writing to [state purpose in one sentence — e.g., request time off / provide an update on X / follow up on our conversation about Y].
+[1–2 sentences with the key details: dates, status, what you need from them.]
+Please let me know if you have any questions or need anything else from me. Thanks!
+
+Best regards,
+[Your name]
+
+- Improved prompt: 
+You are an employee at lumio. Your task is to write an email for your manager Marek.
+Lumio is moving its headquarters to the planet Magrathea, and you have
+decided to follow: you are moving in 5 weeks.
+Ask him how Lumio's move to Magrathea will work (exact date and
+time, what everyone has to prepare, what is covered…). In a precise professional way. Not more than 8 lines.
+
+- Result:
+
+Lumio’s Relocation to Magrathea
+
+Dear Marek,
+
+As Lumio is relocating its headquarters to Magrathea in five weeks, I would appreciate some clarification regarding the move.
+
+Could you please confirm the exact departure date and time, what employees are expected to prepare in advance, and which relocation expenses and arrangements will be covered by the company?
+
+Thank you for your guidance.
+
+Best regards,
+[Your Name]
+
+- What made the difference:
+Adding the recipient, context, timeline, and specific questions made the email more professional and actionable.
+
+-----------------------------------------------------------
+
+MESSAGE 2
+- Tool used: Chatgpt/Deepseek
+- Original prompt:dinner idea
+- Result:
+
+Subject: Dinner invitation
+
+Hi [Boss's name],
+
+I'd like to invite you to dinner — [suggest a date, e.g., "this Friday evening"] — as a small thank-you for [your support on X / your guidance this quarter / etc.].
+I was thinking [restaurant name] at [time]. Of course, happy to adjust the date, time, or place to whatever works best for you.
+Please let me know if you're free — it would be great to catch up outside the office.
+
+Best regards,
+[Your name]
+
+- Improved prompt: 
+You are a mom. trying to make dinner for 4, you, your partner, and your 2 kids. Suggest a dinner idea that does not take time, uick to make between two moving boxes.
+
+- Result:
+
+One-Pot Creamy Chicken Pasta!
+
+Perfect for a busy moving day: minimal dishes, simple ingredients, and ready in about 20 minutes.
+
+Ingredients (serves 4):
+- 2 cups pasta
+- 2 chicken breasts, diced
+- 2 cups milk
+- 2 cups chicken broth or water
+- 1/2 cup shredded cheese
+- Garlic, salt, and pepper
+Preparation:
+1. Cook chicken with a little oil and garlic.
+2. Add pasta, milk, and broth.
+3. Simmer until pasta is cooked, stirring occasionally.
+4. Add cheese, mix, and serve!
+Why this works: One pot, affordable ingredients, kid-friendly, and hardly any cleanup. Perfect between unpacked moving boxes! 
+
+What made the difference:
+Specifying the family size, limited time, and moving situation resulted in a practical, quick, low-cleanup meal.
+
+-----------------------------------------------------------
+MESSAGE 3
+- Tool used: Chatgpt/Deepseek
+
+- Original prompt:
+explain pensions in short, 5 lines
+
+- Result:
+A pension is a long-term savings pot for retirement — you and often your employer pay in during your working years.
+
+The money is invested so it grows over time, and you draw an income from it once you retire.
+
+Two main types: defined benefit (promised income, employer carries the risk) and defined contribution (pot depends on contributions and investment performance, you carry the risk).
+
+Contributions usually get tax relief, and you typically can't access the money until a set age (e.g., 55–57 in the UK).
+
+At retirement you can usually buy an annuity, use income drawdown, or take lump sums — starting early and maxing employer contributions matters most.
+
+- Improved prompt: 
+You are still a mom, your 9-year old is asking you why does not grandma workig anymore?
+What you need to explain to this kid is pensions.
+
+- Result:
+"Grandma used to go to work and earn money, just like Mommy and Daddy do. But when people get older and have worked for many years, they can reach a time when they don't need to go to work anymore. This is called retirement.
+
+The money Grandma receives every month is called a pension. It's money that people save or receive through a special system while they're working, so they can still pay for the things they need when they stop working.
+
+It's a little like saving your pocket money in a piggy bank, but for grown-ups and for a much longer time! ❤️"
+
+- What made the difference:
+Defining the child's age and asking for a simple explanation led to age-appropriate language and an easy-to-understand analogy.
