@@ -1,1 +1,2 @@
-<img width="1920" height="352" alt="Program-Logos_42Amman-42Irbid" src="https://github.com/user-attachments/assets/cffef438-f4cb-41c2-b8c5-62e3e161fd06" />
+<img width="179" height="148" alt="Untitled" src="https://github.com/user-attachments/assets/628368be-1ce0-4c67-84a9-e6cc89c0edc6" />
+
