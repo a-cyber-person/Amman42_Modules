@@ -6,21 +6,7 @@ MESSAGE 1
 - Original prompt: 
 write me an email for my boss
 
-- Result:
-Sure — I can write it, but I need a few details first:
-What's the email about? (e.g., time off request, project update, calling in sick, asking for a raise, following up on something)
-Your boss's name and your name
-Tone — formal, friendly, brief?
-Any specific details to include (dates, numbers, deadlines, etc.)
-If you just want a general template, here's a flexible one:
-Subject: [Clear, specific topic]
-Hi [Boss's name],
-I'm writing to [state purpose in one sentence — e.g., request time off / provide an update on X / follow up on our conversation about Y].
-[1–2 sentences with the key details: dates, status, what you need from them.]
-Please let me know if you have any questions or need anything else from me. Thanks!
-
-Best regards,
-[Your name]
+- Result: A random email, does not do the job.
 
 - Improved prompt: 
 You are an employee at lumio. Your task is to write an email for your manager Marek.
@@ -52,18 +38,7 @@ Adding the recipient, context, timeline, and specific questions made the email m
 MESSAGE 2
 - Tool used: Chatgpt/Deepseek
 - Original prompt:dinner idea
-- Result:
-
-Subject: Dinner invitation
-
-Hi [Boss's name],
-
-I'd like to invite you to dinner — [suggest a date, e.g., "this Friday evening"] — as a small thank-you for [your support on X / your guidance this quarter / etc.].
-I was thinking [restaurant name] at [time]. Of course, happy to adjust the date, time, or place to whatever works best for you.
-Please let me know if you're free — it would be great to catch up outside the office.
-
-Best regards,
-[Your name]
+- Result: A dinner email, did not even give a valid dinner idea
 
 - Improved prompt: 
 You are a mom. trying to make dinner for 4, you, your partner, and your 2 kids. Suggest a dinner idea that does not take time, uick to make between two moving boxes.
@@ -94,21 +69,9 @@ Specifying the family size, limited time, and moving situation resulted in a pra
 -----------------------------------------------------------
 MESSAGE 3
 - Tool used: Chatgpt/Deepseek
-
 - Original prompt:
 explain pensions in short, 5 lines
-
-- Result:
-A pension is a long-term savings pot for retirement — you and often your employer pay in during your working years.
-
-The money is invested so it grows over time, and you draw an income from it once you retire.
-
-Two main types: defined benefit (promised income, employer carries the risk) and defined contribution (pot depends on contributions and investment performance, you carry the risk).
-
-Contributions usually get tax relief, and you typically can't access the money until a set age (e.g., 55–57 in the UK).
-
-At retirement you can usually buy an annuity, use income drawdown, or take lump sums — starting early and maxing employer contributions matters most.
-
+- Result: Long text that is hard to understand for a kid.
 - Improved prompt: 
 You are still a mom, your 9-year old is asking you why does not grandma workig anymore?
 What you need to explain to this kid is pensions.
