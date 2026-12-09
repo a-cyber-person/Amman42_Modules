@@ -1,0 +1,19 @@
+| Action | Owner | Deadline |
+|--------|-------|----------|
+| Send Marek a short AUBE status update (where we are, risks, recommendation) | You | Before the management committee: D+2, 9am (so D+1 at the latest) |
+| Decide the quantity with Marek and give the client a firm answer: 1,500 units for the launch; the extra 300 (1,800 max) only in a separate delivery one week after the launch; 2,000 is impossible | You (with Marek) | Before the call with Helena, and before D+4 |
+| Set up the call with Helena to reassure her and confirm the quantities and the plan | You | In the next few days (suggested: D+3, after the committee) |
+| Confirm the exact number of globes to Aiko (1,500 for the first delivery, plus whether a second delivery of 300 is needed) | You, to Aiko and Thomas | D+4 (otherwise the carrier slot is lost) |
+| If the client accepts the extra 300 units: confirm the order of 300 additional globes with Kofi (Santraginus Glass), delivered one week after the first delivery (D+28) | You / Thomas | After the client's answer, by D+4 |
+| Book the transport for the delivery of the globes (D+21, Light City site), and a separate slot if the 300 extra globes are ordered | Aiko | Once the quantity is confirmed (D+4) |
+| Send the matt brass renders of the 3 lamps to Helena | Sofia | D+3 |
+| Produce the 3 matt brass prototypes (new finish treatment) and deliver them to the client | Thomas | D+9 |
+| Ask Helena when the packaging files are needed and whether she must approve them before printing | You | Today (D+0) |
+| Reply to Sofia with the packaging deadline and approval process | You | Today, right after Helena's answer |
+| Prepare the AUBE packaging files with the new Bazar Betelgeuse logo (new guidelines) and get client approval if required | Sofia | To be confirmed with Helena (the new logo takes effect on D+10) |
+| Receive the 1,500 globes, then run assembly (2 weeks) and transport to the Bazar Betelgeuse warehouses (3 days) | Thomas / Aiko | Delivery D+21, assembly done by D+35, warehouses by D+38 (launch D+42, only 4 days of margin) |
+| Deliver the 300 extra lamps separately, if agreed with the client | Thomas / Aiko | One week after the launch (D+49) |
+
+Notes:
+- D+0 = today. Dates are counted from the thread (launch in 45 days from 3 days ago = D+42).
+- Cancelled and no longer to be done: the copper renders, the search for a backup glass supplier, and the 2,000-unit order.
