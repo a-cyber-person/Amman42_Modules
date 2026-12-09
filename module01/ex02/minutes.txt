@@ -1,0 +1,26 @@
+MINUTES — Marketing launch of the AUBE range (client: Bazar Betelgeuse)
+- Date: Today, 14:02 (year 7419, galactic calendar). The transcript gives no day or month, so dates below are relative to today (D+n).
+- Participants: Me (project manager, chairing), Marek (manager), Léo (marketing), Sofia (designer)
+  Not present but mentioned: Thomas (production), Aiko (logistics)
+
+DECISIONS
+- Retail price of the bedside lamp: €79 (not €89). Bazar Betelgeuse positions AUBE as entry level at €89, and €89 would make it more expensive than their current lamps. Marek checked the margins with Thomas and €79 is still profitable.
+- Photo shoot: in 14 days (D+14), not 11 days. The photographer is not available on the original date. This still meets Léo's deadline of photos within 3 weeks at the latest.
+- Ad budget: €12,000 (not €15,000), subject to finance department approval. Channels as proposed: ads on the Sub-Etha network plus inserts in the Hitchhiker's Guide to the Galaxy.
+
+ACTIONS
+| What                                                                                                                             | Who    | By when                              |
+|----------------------------------------------------------------------------------------------------------------------------------|--------|--------------------------------------|
+| Write and send the minutes, correcting the price to €79                                                                          | Me     | Tonight (D+0)                        |
+| Confirm the new shoot date (D+14) with the photographer                                                                          | Me     | No date given, as soon as possible   |
+| Write and send the brief for the photo shoot                                                                                     | Sofia  | Within 1 week (D+7)                  |
+| Redo the ad budget breakdown at €12,000 and send it to Marek                                                                     | Léo    | Within 4 days (D+4)                  |
+| Meet the finance department and get the €12,000 approved                                                                         | Marek  | Within 8 days (D+8)                  |
+| Send the influencer list with a cost estimate                                                                                    | Léo    | Within 8 days (D+8)                  |
+| Produce the matt brass prototypes for the shoot (mentioned by Sofia; Thomas was not in the meeting, so to be confirmed with him) | Thomas | In 9 days (D+9)                      |
+
+OPEN ISSUES
+- Influencers: not decided. It is still unclear whether they are paid or only sent lamps. This depends on the budget and will be decided once finance approves the €12,000, based on Léo's list and cost estimate.
+- Ad budget: €12,000 is not final until finance approves it (Marek, D+8).
+- Shoot date: still to be confirmed with the photographer.
+- Prototypes: the delivery date (D+9) comes from Sofia's remarks and has not been confirmed with Thomas.
