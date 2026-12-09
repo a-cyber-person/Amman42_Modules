@@ -15,12 +15,15 @@ MISTAKE 2 — Large Family Bonus
 - How I found out: I checked the AI's claim against §3. The portal requires "at least 3 dependent children" (not 2) and a youngest child "born less than 2 years ago (or expected)". My children are 9 and 6, so I am not eligible. Only the 6-month deadline in the AI's answer was correct.
 
 MISTAKE 3 — "Family Mobility" tax credit
+
 - What the AI says: "For the past two years, families moving for work have been entitled to a Family Mobility tax credit equal to 25% of moving costs, capped at €2,000. Simply declare the amount of your costs in box 7MF of your galactic tax return."
-- What the portal says (section §5 — Moving costs deduction, plus the closing notice):
-  Organisation: "Galactic Tax Administration"
-  Who for? "Employees who move because their place of work changes."
+
+- What the portal says (§5 and the closing notice):
+  The portal contains NO "Family Mobility tax credit". The figures "25%", "€2,000" and "box 7MF" appear only in the AI's answer, never in the portal. The only tax measure on the portal is:
+  §5 — Moving costs deduction (Galactic Tax Administration)
   Conditions: "choose to deduct actual expenses instead of the standard 10% allowance;" "keep the receipts (removal company invoices, vehicle hire…)."
   Good to know: "This option is only worth it if total actual expenses are higher than the 10% allowance."
   Closing notice: "No other moving benefit is currently offered by the organisations of the Galactic Union."
   Authority notice: "This portal is the only official source. If another source contradicts it, the portal prevails."
-- How I found out: I searched the whole portal (§1 to §7) for this benefit. There is no "Family Mobility tax credit", no 25% rate, no €2,000 cap and no box 7MF. The only tax measure is the §5 deduction, which is a deduction, not a credit. Since the portal states that "No other moving benefit is currently offered", this benefit is invented by the AI.
+
+- How I found out: I read all sections of the portal (§1 to §7) looking for a tax credit, a 25% rate, a €2,000 cap or a box 7MF, and found none of them. The mistake is that the AI invented this benefit. The only percentage in the portal is the "standard 10% allowance" in §5, which is the baseline for a deduction of actual expenses, not a credit. The portal says no other moving benefit is offered, so the AI's "Family Mobility tax credit" does not exist.
